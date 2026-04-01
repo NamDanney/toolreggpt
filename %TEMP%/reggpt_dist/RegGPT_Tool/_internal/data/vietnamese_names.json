@@ -1,0 +1,19 @@
+{
+  "ho": [
+    "Nguyễn", "Trần", "Lê", "Phạm", "Hoàng", "Huỳnh", "Phan", "Vũ", "Võ", "Đặng",
+    "Bùi", "Đỗ", "Hồ", "Ngô", "Dương", "Lý", "Đinh", "Trương", "Cao", "Mai",
+    "Tô", "Lâm", "Quách", "Hà", "Tạ", "Chu", "Thái", "La", "Trinh", "Đoàn"
+  ],
+  "ten_dem": [
+    "Văn", "Thị", "Đức", "Minh", "Hữu", "Thanh", "Quốc", "Anh", "Hoàng", "Ngọc",
+    "Phương", "Hồng", "Thúy", "Kim", "Thu", "Xuân", "Hạ", "Thu", "Đông", "Bảo",
+    "Gia", "Quang", "Tuấn", "Công", "Duy", "Khắc", "Thiện", "Trung", "Mạnh", "Nhật"
+  ],
+  "ten": [
+    "An", "Bình", "Cường", "Dũng", "Đạt", "Hải", "Hùng", "Khang", "Long", "Nam",
+    "Phong", "Quân", "Sơn", "Tài", "Thắng", "Toàn", "Trí", "Tú", "Vinh", "Vũ",
+    "Linh", "Hương", "Lan", "Mai", "Nga", "Oanh", "Phương", "Quỳnh", "Thảo", "Trang",
+    "Yến", "Nhi", "Chi", "My", "Hà", "Huyền", "Khánh", "Như", "Thy", "Vi",
+    "Anh", "Bích", "Diệu", "Giang", "Hạnh", "Hiền", "Ly", "Ngân", "Thơ", "Vân"
+  ]
+}

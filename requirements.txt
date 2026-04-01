@@ -1,0 +1,12 @@
+selenium==4.15.0
+undetected-chromedriver==3.5.4
+requests==2.31.0
+fake-useragent==1.4.0
+python-dotenv==1.0.0
+Faker==20.1.0
+pandas==2.1.0
+pyotp==2.9.0
+Pillow==10.1.0
+pyzbar==0.1.9
+pyperclip==1.8.2
+PyQt5==5.15.10  
